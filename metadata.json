@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Thumbnail Genius",
+  "description": "An intelligent application that uses Gemini to generate compelling YouTube thumbnails based on a concept image, user-provided assets, and a text prompt.",
+  "requestFramePermissions": []
+}
